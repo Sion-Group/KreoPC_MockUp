@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KreoPC - Tienda de Tecnología</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="logo">
+                    <h1>KreoPC</h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar productos...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <div class="action-item">
+                        <i class="fas fa-user"></i>
+                        <span>Cuenta</span>
+                    </div>
+                    <div class="action-item cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge">0</span>
+                        <span class="cart-total">$0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li><a href="#" class="active">Inicio</a></li>
+                    <li><a href="#distribuidores">Distribuidores</a></li>
+                    <li class="dropdown">
+                        <a href="#contacto">Contáctanos <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#contacto-directo">Contacto Directo</a></li>
+                            <li><a href="#pqr">PQR</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#ofertas">Ofertas</a></li>
+                    <li><a href="#arma-tu-pc">Arma tu PC</a></li>
+                </ul>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Productos</h2>
+            </div>
+
+            <div class="categories-buttons">
+                <button class="category-btn">
+                    <span class="btn-text">ACCESORIOS</span>
+                    <span class="btn-count">6 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">CHASIS</span>
+                    <span class="btn-count">43 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">FUENTES DE PODER</span>
+                    <span class="btn-count">27 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">MODDING</span>
+                    <span class="btn-count">7 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">MONITORES</span>
+                    <span class="btn-count">4 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">PC GAMER</span>
+                    <span class="btn-count">7 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">PERIFÉRICOS</span>
+                    <span class="btn-count">34 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">PORTÁTILES GAMER</span>
+                    <span class="btn-count">2 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">REFRIGERACIÓN</span>
+                    <span class="btn-count">54 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">SILLAS GAMER</span>
+                    <span class="btn-count">12 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">TARJETAS DE VIDEO</span>
+                    <span class="btn-count">4 Productos</span>
+                </button>
+
+                <button class="category-btn">
+                    <span class="btn-text">WORKSTATION</span>
+                    <span class="btn-count">4 Productos</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="#">Inicio</a>
+                <span>/</span>
+                <span>Tienda</span>
+            </div>
+
+            <div class="shop-layout">
+                <aside class="sidebar">
+                    <div class="widget">
+                        <h3>Categorías</h3>
+                        <ul class="category-list">
+                            <li>
+                                <label class="checkbox-container">
+                                    <input type="checkbox" data-category="accesorios">
+                                    <span class="checkmark"></span>
+                                    Accesorios <span class="count">(15)</span>
+                                </label>
+                            </li>
+                            <li>
+                                <label class="checkbox-container">
+                                    <input type="checkbox" data-category="chasis">
+                                    <span class="checkmark"></span>
+                                    Chasis <span class="count">(8)</span>
+                                </label>
+                            </li>
+                            <li>
+                                <label class="checkbox-container">
+                                    <input type="checkbox" data-category="fuentes">
+                                    <span class="checkmark"></span>
+                                    Fuentes de Poder <span class="count">(12)</span>
+                                </label>
+                            </li>
+                            <li>
+                                <label class="checkbox-container">
+                                    <input type="checkbox" data-category="refrigeracion">
+                                    <span class="checkmark"></span>
+                                    Refrigeración <span class="count">(10)</span>
+                                </label>
+                            </li>
+                            <li>
+                                <label class="checkbox-container">
+                                    <input type="checkbox" data-category="perifericos">
+                                    <span class="checkmark"></span>
+                                    Periféricos <span class="count">(20)</span>
+                                </label>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="widget">
+                        <h3>Filtrar por Precio</h3>
+                        <div class="price-filter">
+                            <input type="range" min="0" max="2000000" value="1000000" id="priceRange">
+                            <div class="price-display">
+                                <span>$0</span>
+                                <span id="currentPrice">$1.000.000</span>
+                            </div>
+                            <button class="filter-btn">Filtrar</button>
+                        </div>
+                    </div>
+
+                    <div class="widget">
+                        <h3>Productos Destacados</h3>
+                        <div class="featured-products">
+                            <div class="featured-item">
+                                <img src="https://via.placeholder.com/80x80/2a2a2a/ffffff?text=RGB" alt="Producto">
+                                <div class="featured-info">
+                                    <h4>Teclado RGB Gaming</h4>
+                                    <p class="price">$350.000</p>
+                                </div>
+                            </div>
+                            <div class="featured-item">
+                                <img src="https://via.placeholder.com/80x80/2a2a2a/ffffff?text=Mouse" alt="Producto">
+                                <div class="featured-info">
+                                    <h4>Mouse Gamer Pro</h4>
+                                    <p class="price">$250.000</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <div class="products-section">
+                    <div class="shop-header">
+                        <p class="results-count">Mostrando 12 resultados</p>
+                        <div class="sort-options">
+                            <select id="sortSelect">
+                                <option value="default">Orden por defecto</option>
+                                <option value="price-low">Precio: Menor a Mayor</option>
+                                <option value="price-high">Precio: Mayor a Menor</option>
+                                <option value="name">Nombre: A-Z</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="products-grid">
+                        <div class="product-card" data-category="perifericos" data-price="350000">
+                            <div class="product-badge">Nuevo</div>
+                            <div class="product-image">
+                                <img src="img/teclado-rgb.png" alt="Teclado RGB">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Periféricos</span>
+                                <h3 class="product-name">Teclado Mecánico RGB Gaming</h3>
+                                <div class="product-price">
+                                    <span class="price">$350.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="chasis" data-price="580000">
+                            <div class="product-image">
+                                <img src="img/case-gaming.png" alt="Case Gaming">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Chasis</span>
+                                <h3 class="product-name">Case Gaming ATX RGB</h3>
+                                <div class="product-price">
+                                    <span class="price">$580.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="refrigeracion" data-price="420000">
+                            <div class="product-badge sale">-20%</div>
+                            <div class="product-image">
+                                <img src="img/cooler-cpu.png" alt="Cooler CPU">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Refrigeración</span>
+                                <h3 class="product-name">Cooler CPU Líquido 240mm</h3>
+                                <div class="product-price">
+                                    <span class="old-price">$525.000</span>
+                                    <span class="price">$420.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="fuentes" data-price="480000">
+                            <div class="product-image">
+                                <img src="img/psu-750w.png" alt="PSU">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Fuentes de Poder</span>
+                                <h3 class="product-name">Fuente de Poder 750W 80+ Gold</h3>
+                                <div class="product-price">
+                                    <span class="price">$480.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="perifericos" data-price="250000">
+                            <div class="product-badge">Hot</div>
+                            <div class="product-image">
+                                <img src="img/mouse-gaming.png" alt="Mouse Gaming">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Periféricos</span>
+                                <h3 class="product-name">Mouse Gaming RGB 16000 DPI</h3>
+                                <div class="product-price">
+                                    <span class="price">$250.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="accesorios" data-price="120000">
+                            <div class="product-image">
+                                <img src="img/mousepad-xl.png" alt="Mousepad">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Accesorios</span>
+                                <h3 class="product-name">Mousepad Gaming XL RGB</h3>
+                                <div class="product-price">
+                                    <span class="price">$120.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="perifericos" data-price="380000">
+                            <div class="product-image">
+                                <img src="img/headset-gaming.png" alt="Headset">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Periféricos</span>
+                                <h3 class="product-name">Headset Gaming 7.1 Surround</h3>
+                                <div class="product-price">
+                                    <span class="price">$380.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="refrigeracion" data-price="180000">
+                            <div class="product-image">
+                                <img src="img/fan-rgb.png" alt="Fan RGB">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Refrigeración</span>
+                                <h3 class="product-name">Kit 3 Ventiladores RGB 120mm</h3>
+                                <div class="product-price">
+                                    <span class="price">$180.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="accesorios" data-price="1350000">
+                            <div class="product-badge sale">-15%</div>
+                            <div class="product-image">
+                                <img src="img/monitor-gaming.png" alt="Monitor">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Accesorios</span>
+                                <h3 class="product-name">Monitor Gaming 27" 144Hz</h3>
+                                <div class="product-price">
+                                    <span class="old-price">$1.590.000</span>
+                                    <span class="price">$1.350.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="chasis" data-price="320000">
+                            <div class="product-image">
+                                <img src="img/case-mini.png" alt="Case Mini">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Chasis</span>
+                                <h3 class="product-name">Case Mini-ITX Compacto</h3>
+                                <div class="product-price">
+                                    <span class="price">$320.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="fuentes" data-price="350000">
+                            <div class="product-image">
+                                <img src="img/psu-650w.png" alt="PSU">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Fuentes de Poder</span>
+                                <h3 class="product-name">Fuente de Poder 650W 80+ Bronze</h3>
+                                <div class="product-price">
+                                    <span class="price">$350.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="accesorios" data-price="220000">
+                            <div class="product-badge">Nuevo</div>
+                            <div class="product-image">
+                                <img src="img/webcam-hd.png" alt="Webcam">
+                                <div class="product-overlay">
+                                    <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                    <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Accesorios</span>
+                                <h3 class="product-name">Webcam HD 1080p con Micrófono</h3>
+                                <div class="product-price">
+                                    <span class="price">$220.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pagination">
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h2 class="footer-logo">KreoPC</h2>
+                    <p>Tu tienda de confianza para Gaming PCs y Workstations de alto rendimiento.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Productos</a></li>
+                        <li><a href="#">Servicios</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Servicio al Cliente</h3>
+                    <ul>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Envíos</a></li>
+                        <li><a href="#">Devoluciones</a></li>
+                        <li><a href="#">Garantía</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Información</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@kreopc.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Ciudad</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+                <p>&copy; 2024 KreoPC. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="quickViewModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="img/producto-default.png" alt="Producto">
+                </div>
+                <div class="modal-info">
+                    <h2>Nombre del Producto</h2>
+                    <p class="modal-price">$350.000</p>
+                    <p class="modal-description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                    <div class="modal-actions">
+                        <input type="number" value="1" min="1" class="quantity-input">
+                        <button class="btn-primary">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
