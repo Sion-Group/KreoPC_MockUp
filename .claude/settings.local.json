@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "WebFetch(domain:gtech.systems)",
-      "Bash(git init:*)"
+      "Bash(git init:*)",
+      "Bash(cp:*)",
+      "Bash(shopify theme:*)"
     ],
     "deny": [],
     "ask": []

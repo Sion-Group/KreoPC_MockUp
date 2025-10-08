@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arma tu PC - KreoPC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="arma-tu-pc.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="logo">
+                    <h1><a href="index.html" style="color: inherit; text-decoration: none;">KreoPC</a></h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar productos...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <div class="action-item">
+                        <i class="fas fa-user"></i>
+                        <span>Cuenta</span>
+                    </div>
+                    <div class="action-item cart">
+                        <div class="cart-icon-wrapper">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge">0</span>
+                        </div>
+                        <span class="cart-total">$0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#distribuidores">Distribuidores</a></li>
+                    <li class="dropdown">
+                        <a href="#contacto">Contáctanos <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#contacto-directo">Contacto Directo</a></li>
+                            <li><a href="#pqr">PQR</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#ofertas">Ofertas</a></li>
+                    <li><a href="arma-tu-pc.html" class="active">Arma tu PC</a></li>
+                </ul>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pc-builder-main">
+        <div class="container">
+            <div class="builder-header">
+                <h1>Arma tu PC</h1>
+                <p>Selecciona cada componente para personalizar tu computador</p>
+            </div>
+
+            <div class="pc-configurator">
+                <!-- Chasis Central -->
+                <div class="component-center">
+                    <div class="component-card main-case" id="case-card">
+                        <div class="component-image">
+                            <img src="img/chasisGaming.png" alt="Case" id="case-image">
+                        </div>
+                        <div class="component-info">
+                            <h3>Chasis</h3>
+                            <p class="component-name" id="case-name">Seleccionar Case</p>
+                            <p class="component-price" id="case-price">$0</p>
+                        </div>
+                        <button class="select-btn" onclick="openSelector('case')">Seleccionar</button>
+                    </div>
+                </div>
+
+                <!-- Componentes Superiores -->
+                <div class="components-top">
+                    <!-- Ventilador -->
+                    <div class="component-card" id="fan-card">
+                        <div class="component-image">
+                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Ventilador" alt="Ventilador" id="fan-image">
+                        </div>
+                        <div class="component-info">
+                            <h3>Ventilador</h3>
+                            <p class="component-name" id="fan-name">No seleccionado</p>
+                            <p class="component-price" id="fan-price">$0</p>
+                        </div>
+                        <button class="select-btn" onclick="openSelector('fan')">Seleccionar</button>
+                    </div>
+
+                    <!-- Disipador -->
+                    <div class="component-card" id="cooler-card">
+                        <div class="component-image">
+                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Disipador" alt="Disipador" id="cooler-image">
+                        </div>
+                        <div class="component-info">
+                            <h3>Disipador</h3>
+                            <p class="component-name" id="cooler-name">No seleccionado</p>
+                            <p class="component-price" id="cooler-price">$0</p>
+                        </div>
+                        <button class="select-btn" onclick="openSelector('cooler')">Seleccionar</button>
+                    </div>
+                </div>
+
+                <!-- Componentes Izquierda -->
+                <div class="components-left">
+                    <!-- Fuente de Poder -->
+                    <div class="component-card" id="psu-card">
+                        <div class="component-image">
+                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=PSU" alt="PSU" id="psu-image">
+                        </div>
+                        <div class="component-info">
+                            <h3>Fuente de Poder</h3>
+                            <p class="component-name" id="psu-name">No seleccionado</p>
+                            <p class="component-price" id="psu-price">$0</p>
+                        </div>
+                        <button class="select-btn" onclick="openSelector('psu')">Seleccionar</button>
+                    </div>
+
+                    <!-- Tarjeta Madre -->
+                    <div class="component-card" id="motherboard-card">
+                        <div class="component-image">
+                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Motherboard" alt="Motherboard" id="motherboard-image">
+                        </div>
+                        <div class="component-info">
+                            <h3>Tarjeta Madre</h3>
+                            <p class="component-name" id="motherboard-name">No seleccionado</p>
+                            <p class="component-price" id="motherboard-price">$0</p>
+                        </div>
+                        <button class="select-btn" onclick="openSelector('motherboard')">Seleccionar</button>
+                    </div>
+                </div>
+
+                <!-- Componentes Derecha -->
+                <div class="components-right">
+                    <!-- Disco Duro -->
+                    <div class="component-card" id="storage-card">
+                        <div class="component-image">
+                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Storage" alt="Storage" id="storage-image">
+                        </div>
+                        <div class="component-info">
+                            <h3>Disco Duro</h3>
+                            <p class="component-name" id="storage-name">No seleccionado</p>
+                            <p class="component-price" id="storage-price">$0</p>
+                        </div>
+                        <button class="select-btn" onclick="openSelector('storage')">Seleccionar</button>
+                    </div>
+
+                    <!-- RAM -->
+                    <div class="component-card" id="ram-card">
+                        <div class="component-image">
+                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=RAM" alt="RAM" id="ram-image">
+                        </div>
+                        <div class="component-info">
+                            <h3>Módulos RAM</h3>
+                            <p class="component-name" id="ram-name">No seleccionado</p>
+                            <p class="component-price" id="ram-price">$0</p>
+                        </div>
+                        <button class="select-btn" onclick="openSelector('ram')">Seleccionar</button>
+                    </div>
+                </div>
+
+                <!-- Componentes Inferiores -->
+                <div class="components-bottom">
+                    <!-- Procesador -->
+                    <div class="component-card" id="cpu-card">
+                        <div class="component-image">
+                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=CPU" alt="CPU" id="cpu-image">
+                        </div>
+                        <div class="component-info">
+                            <h3>Procesador</h3>
+                            <p class="component-name" id="cpu-name">No seleccionado</p>
+                            <p class="component-price" id="cpu-price">$0</p>
+                        </div>
+                        <button class="select-btn" onclick="openSelector('cpu')">Seleccionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resumen del PC -->
+            <div class="pc-summary">
+                <h2>Resumen de tu PC</h2>
+                <div class="summary-content">
+                    <div class="summary-items" id="summary-items">
+                        <p class="empty-message">No has seleccionado componentes aún</p>
+                    </div>
+                    <div class="summary-total">
+                        <h3>Total: <span id="total-price">$0</span></h3>
+                        <button class="add-to-cart-btn">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal de Selección -->
+    <div id="selectorModal" class="modal">
+        <div class="modal-content selector-modal">
+            <span class="close" onclick="closeSelector()">&times;</span>
+            <h2 id="modal-title">Seleccionar Componente</h2>
+            <div class="products-list" id="products-list">
+                <!-- Los productos se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h2 class="footer-logo">KreoPC</h2>
+                    <p>Tu tienda de confianza para Gaming PCs y Workstations de alto rendimiento.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Productos</a></li>
+                        <li><a href="#">Servicios</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Servicio al Cliente</h3>
+                    <ul>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Envíos</a></li>
+                        <li><a href="#">Devoluciones</a></li>
+                        <li><a href="#">Garantía</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Información</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@kreopc.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Ciudad</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+                <p>&copy; 2024 KreoPC. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="arma-tu-pc.js"></script>
+</body>
+</html>
