@@ -55,16 +55,207 @@
         </nav>
     </header>
 
-    <!-- Banner Publicitario -->
+    <!-- Banner Publicitario Carousel -->
     <section class="banner-section">
         <div class="container">
-            <div class="banner-container">
-                <img src="img/Banner.jpg" alt="Banner Publicitario" class="banner-image">
-                <div class="banner-overlay">
-                    <h2 class="banner-title">¡Ofertas Especiales!</h2>
-                    <p class="banner-text">Hasta 30% de descuento en productos seleccionados</p>
-                    <a href="#ofertas" class="banner-btn">Ver Ofertas</a>
+            <div class="banner-carousel-wrapper">
+                <button class="banner-carousel-btn banner-carousel-prev" id="bannerPrevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="banner-carousel" id="bannerCarousel">
+                    <div class="banner-track" id="bannerTrack">
+                        <!-- Banner 1 -->
+                        <div class="banner-slide">
+                            <img src="img/Banner.jpg" alt="Banner Publicitario 1" class="banner-image">
+                            <div class="banner-overlay">
+                                <h2 class="banner-title">¡Ofertas Especiales!</h2>
+                                <p class="banner-text">Hasta 30% de descuento en productos seleccionados</p>
+                                <a href="#ofertas" class="banner-btn">Ver Ofertas</a>
+                            </div>
+                        </div>
+
+                        <!-- Banner 2 - MSI -->
+                        <div class="banner-slide">
+                            <img src="img/MSIBanner.jpg" alt="MSI Gaming Banner" class="banner-image">
+                            <div class="banner-overlay">
+                                <h2 class="banner-title">MSI Gaming Series</h2>
+                                <p class="banner-text">Potencia extrema para gaming profesional</p>
+                                <a href="#productos" class="banner-btn">Ver Productos MSI</a>
+                            </div>
+                        </div>
+
+                        <!-- Banner 3 - ASUS -->
+                        <div class="banner-slide">
+                            <img src="img/ASUSBanner.jpeg" alt="ASUS ROG Banner" class="banner-image">
+                            <div class="banner-overlay">
+                                <h2 class="banner-title">ASUS Republic of Gamers</h2>
+                                <p class="banner-text">Tecnología de vanguardia para los verdaderos gamers</p>
+                                <a href="#productos" class="banner-btn">Ver Productos ASUS</a>
+                            </div>
+                        </div>
+
+                        <!-- Banner 4 - Corsair -->
+                        <div class="banner-slide">
+                            <img src="img/CorsairBanner.jpg" alt="Corsair Banner" class="banner-image">
+                            <div class="banner-overlay">
+                                <h2 class="banner-title">Corsair Premium Components</h2>
+                                <p class="banner-text">Rendimiento y calidad para tu setup gaming</p>
+                                <a href="#productos" class="banner-btn">Ver Productos Corsair</a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
+                <button class="banner-carousel-btn banner-carousel-next" id="bannerNextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <div class="banner-indicators" id="bannerIndicators">
+                    <span class="banner-indicator active" data-banner="0"></span>
+                    <span class="banner-indicator" data-banner="1"></span>
+                    <span class="banner-indicator" data-banner="2"></span>
+                    <span class="banner-indicator" data-banner="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Ofertas Especiales -->
+    <section class="special-offers-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>OFERTAS ESPECIALES</h2>
+                <p>¡Aprovecha estos descuentos increíbles por tiempo limitado!</p>
+            </div>
+
+            <div class="offers-carousel-container">
+                <button class="carousel-btn carousel-prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="offers-carousel" id="offersCarousel">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Portátil 1 -->
+                        <div class="offer-card">
+                            <div class="discount-badge">-40%</div>
+                            <div class="offer-image">
+                                <img src="img/chasisGaming.png" alt="Laptop Gaming">
+                            </div>
+                            <div class="offer-info">
+                                <span class="offer-category">Portátiles</span>
+                                <h3>Laptop Gaming ROG Strix G15</h3>
+                                <p class="offer-specs">RTX 3060 | Ryzen 7 | 16GB RAM</p>
+                                <div class="offer-price">
+                                    <span class="original-price">$4.500.000</span>
+                                    <span class="discount-price">$2.700.000</span>
+                                </div>
+                                <button class="offer-btn">Comprar Ahora</button>
+                            </div>
+                        </div>
+
+                        <!-- Gráfica 1 -->
+                        <div class="offer-card">
+                            <div class="discount-badge">-35%</div>
+                            <div class="offer-image">
+                                <img src="img/chasisGaming.png" alt="RTX 4070">
+                            </div>
+                            <div class="offer-info">
+                                <span class="offer-category">Tarjetas Gráficas</span>
+                                <h3>NVIDIA GeForce RTX 4070</h3>
+                                <p class="offer-specs">12GB GDDR6X | DLSS 3</p>
+                                <div class="offer-price">
+                                    <span class="original-price">$3.200.000</span>
+                                    <span class="discount-price">$2.080.000</span>
+                                </div>
+                                <button class="offer-btn">Comprar Ahora</button>
+                            </div>
+                        </div>
+
+                        <!-- PC Prearmado 1 -->
+                        <div class="offer-card">
+                            <div class="discount-badge">-25%</div>
+                            <div class="offer-image">
+                                <img src="img/chasisGaming.png" alt="PC Gaming">
+                            </div>
+                            <div class="offer-info">
+                                <span class="offer-category">PC Prearmado</span>
+                                <h3>KreoPC Ultimate Gaming</h3>
+                                <p class="offer-specs">i7-13700K | RTX 4070 Ti | 32GB</p>
+                                <div class="offer-price">
+                                    <span class="original-price">$8.000.000</span>
+                                    <span class="discount-price">$6.000.000</span>
+                                </div>
+                                <button class="offer-btn">Comprar Ahora</button>
+                            </div>
+                        </div>
+
+                        <!-- Portátil 2 -->
+                        <div class="offer-card">
+                            <div class="discount-badge">-30%</div>
+                            <div class="offer-image">
+                                <img src="img/chasisGaming.png" alt="Laptop MSI">
+                            </div>
+                            <div class="offer-info">
+                                <span class="offer-category">Portátiles</span>
+                                <h3>MSI Katana GF66</h3>
+                                <p class="offer-specs">RTX 3050 Ti | i5-11400H | 8GB</p>
+                                <div class="offer-price">
+                                    <span class="original-price">$3.500.000</span>
+                                    <span class="discount-price">$2.450.000</span>
+                                </div>
+                                <button class="offer-btn">Comprar Ahora</button>
+                            </div>
+                        </div>
+
+                        <!-- Gráfica 2 -->
+                        <div class="offer-card">
+                            <div class="discount-badge">-20%</div>
+                            <div class="offer-image">
+                                <img src="img/chasisGaming.png" alt="RTX 3080">
+                            </div>
+                            <div class="offer-info">
+                                <span class="offer-category">Tarjetas Gráficas</span>
+                                <h3>NVIDIA GeForce RTX 3080</h3>
+                                <p class="offer-specs">10GB GDDR6X | Ray Tracing</p>
+                                <div class="offer-price">
+                                    <span class="original-price">$2.800.000</span>
+                                    <span class="discount-price">$2.240.000</span>
+                                </div>
+                                <button class="offer-btn">Comprar Ahora</button>
+                            </div>
+                        </div>
+
+                        <!-- PC Prearmado 2 -->
+                        <div class="offer-card">
+                            <div class="discount-badge">-33%</div>
+                            <div class="offer-image">
+                                <img src="img/chasisGaming.png" alt="PC Creator">
+                            </div>
+                            <div class="offer-info">
+                                <span class="offer-category">PC Prearmado</span>
+                                <h3>KreoPC Creator Pro</h3>
+                                <p class="offer-specs">Ryzen 9 7900X | RTX 4080 | 64GB</p>
+                                <div class="offer-price">
+                                    <span class="original-price">$12.000.000</span>
+                                    <span class="discount-price">$8.040.000</span>
+                                </div>
+                                <button class="offer-btn">Comprar Ahora</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn carousel-next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="carousel-indicators" id="carouselIndicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+                <span class="indicator" data-slide="3"></span>
             </div>
         </div>
     </section>
@@ -346,7 +537,7 @@
 
                         <div class="product-card" data-category="perifericos" data-price="380000">
                             <div class="product-image">
-                                <img src="img/headset-gaming.png" alt="Headset">
+                                <img src="img/Engranajes.png" alt="Headset">
                                 <div class="product-overlay">
                                     <button class="quick-view"><i class="fas fa-eye"></i></button>
                                     <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
@@ -363,7 +554,7 @@
 
                         <div class="product-card" data-category="refrigeracion" data-price="180000">
                             <div class="product-image">
-                                <img src="img/fan-rgb.png" alt="Fan RGB">
+                                <img src="img/VentiladorX.png" alt="Fan RGB">
                                 <div class="product-overlay">
                                     <button class="quick-view"><i class="fas fa-eye"></i></button>
                                     <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
@@ -381,7 +572,7 @@
                         <div class="product-card" data-category="accesorios" data-price="1350000">
                             <div class="product-badge sale">-15%</div>
                             <div class="product-image">
-                                <img src="img/monitor-gaming.png" alt="Monitor">
+                                <img src="img/Engranajes.png" alt="Monitor">
                                 <div class="product-overlay">
                                     <button class="quick-view"><i class="fas fa-eye"></i></button>
                                     <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
@@ -399,7 +590,7 @@
 
                         <div class="product-card" data-category="chasis" data-price="320000">
                             <div class="product-image">
-                                <img src="img/case-mini.png" alt="Case Mini">
+                                <img src="img/chasisGaming.png" alt="Case Mini">
                                 <div class="product-overlay">
                                     <button class="quick-view"><i class="fas fa-eye"></i></button>
                                     <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
@@ -416,7 +607,7 @@
 
                         <div class="product-card" data-category="fuentes" data-price="350000">
                             <div class="product-image">
-                                <img src="img/psu-650w.png" alt="PSU">
+                                <img src="img/Fuente de Poder 750W 80+ Gold.png" alt="PSU">
                                 <div class="product-overlay">
                                     <button class="quick-view"><i class="fas fa-eye"></i></button>
                                     <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
@@ -434,7 +625,7 @@
                         <div class="product-card" data-category="accesorios" data-price="220000">
                             <div class="product-badge">Nuevo</div>
                             <div class="product-image">
-                                <img src="img/webcam-hd.png" alt="Webcam">
+                                <img src="img/Engranajes.png" alt="Webcam">
                                 <div class="product-overlay">
                                     <button class="quick-view"><i class="fas fa-eye"></i></button>
                                     <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>

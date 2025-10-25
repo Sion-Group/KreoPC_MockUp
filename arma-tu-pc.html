@@ -84,7 +84,7 @@
                     <!-- Ventilador -->
                     <div class="component-card" id="fan-card">
                         <div class="component-image">
-                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Ventilador" alt="Ventilador" id="fan-image">
+                            <img src="img/Engranajes.png" alt="Ventilador" id="fan-image">
                         </div>
                         <div class="component-info">
                             <h3>Ventilador</h3>
@@ -97,7 +97,7 @@
                     <!-- Disipador -->
                     <div class="component-card" id="cooler-card">
                         <div class="component-image">
-                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Disipador" alt="Disipador" id="cooler-image">
+                            <img src="img/Engranajes.png" alt="Disipador" id="cooler-image">
                         </div>
                         <div class="component-info">
                             <h3>Disipador</h3>
@@ -113,7 +113,7 @@
                     <!-- Fuente de Poder -->
                     <div class="component-card" id="psu-card">
                         <div class="component-image">
-                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=PSU" alt="PSU" id="psu-image">
+                            <img src="img/Engranajes.png" alt="PSU" id="psu-image">
                         </div>
                         <div class="component-info">
                             <h3>Fuente de Poder</h3>
@@ -126,7 +126,7 @@
                     <!-- Tarjeta Madre -->
                     <div class="component-card" id="motherboard-card">
                         <div class="component-image">
-                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Motherboard" alt="Motherboard" id="motherboard-image">
+                            <img src="img/Engranajes.png" alt="Motherboard" id="motherboard-image">
                         </div>
                         <div class="component-info">
                             <h3>Tarjeta Madre</h3>
@@ -142,7 +142,7 @@
                     <!-- Disco Duro -->
                     <div class="component-card" id="storage-card">
                         <div class="component-image">
-                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Storage" alt="Storage" id="storage-image">
+                            <img src="img/Engranajes.png" alt="Storage" id="storage-image">
                         </div>
                         <div class="component-info">
                             <h3>Disco Duro</h3>
@@ -155,7 +155,7 @@
                     <!-- RAM -->
                     <div class="component-card" id="ram-card">
                         <div class="component-image">
-                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=RAM" alt="RAM" id="ram-image">
+                            <img src="img/Engranajes.png" alt="RAM" id="ram-image">
                         </div>
                         <div class="component-info">
                             <h3>Módulos RAM</h3>
@@ -171,7 +171,7 @@
                     <!-- Procesador -->
                     <div class="component-card" id="cpu-card">
                         <div class="component-image">
-                            <img src="https://via.placeholder.com/150x150/1a1a1a/ffffff?text=CPU" alt="CPU" id="cpu-image">
+                            <img src="img/Engranajes.png" alt="CPU" id="cpu-image">
                         </div>
                         <div class="component-info">
                             <h3>Procesador</h3>
@@ -185,15 +185,27 @@
 
             <!-- Resumen del PC -->
             <div class="pc-summary">
-                <h2>Resumen de tu PC</h2>
+                <h2>Tu Build <span class="component-counter" id="component-counter">0/8</span></h2>
+                <div class="build-progress">
+                    <div class="progress-item" data-component="case" title="Chasis"></div>
+                    <div class="progress-item" data-component="fan" title="Ventilador"></div>
+                    <div class="progress-item" data-component="cooler" title="Disipador"></div>
+                    <div class="progress-item" data-component="psu" title="Fuente"></div>
+                    <div class="progress-item" data-component="motherboard" title="Motherboard"></div>
+                    <div class="progress-item" data-component="storage" title="Disco"></div>
+                    <div class="progress-item" data-component="ram" title="RAM"></div>
+                    <div class="progress-item" data-component="cpu" title="CPU"></div>
+                </div>
                 <div class="summary-content">
                     <div class="summary-items" id="summary-items">
-                        <p class="empty-message">No has seleccionado componentes aún</p>
+                        <p class="empty-message">✨ Comienza seleccionando componentes</p>
                     </div>
                     <div class="summary-total">
-                        <h3>Total: <span id="total-price">$0</span></h3>
-                        <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        <h3>Total:<span id="total-price">$0</span></h3>
                     </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-shopping-cart"></i> Agregar al Carrito
+                    </button>
                 </div>
             </div>
         </div>

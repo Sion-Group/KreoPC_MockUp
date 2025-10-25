@@ -17,8 +17,9 @@ const productsDatabase = {
         { id: 2, name: 'Case Mini-ITX Compacto', price: 320000, image: 'img/chasisGaming.png' }
     ],
     fan: [
-        { id: 3, name: 'Kit 3 Ventiladores RGB 120mm', price: 180000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Fan' },
-        { id: 4, name: 'Ventilador 140mm Silent', price: 80000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Fan' }
+        { id: 3, name: 'Kit 3 Ventiladores RGB 120mm', price: 180000, image: 'img/VentiladorX.png' },
+        { id: 4, name: 'Ventilador 140mm Silent', price: 80000, image: 'img/VentiladorX.png' },
+        { id: 17, name: 'Ventilador Premium 120mm', price: 95000, image: 'img/VentiladorX.png' }
     ],
     cooler: [
         { id: 5, name: 'Cooler CPU Líquido 240mm', price: 420000, image: 'img/radiator CPU liquido.png' },
@@ -29,20 +30,28 @@ const productsDatabase = {
         { id: 8, name: 'Fuente de Poder 650W 80+ Bronze', price: 350000, image: 'img/Fuente de Poder 750W 80+ Gold.png' }
     ],
     motherboard: [
-        { id: 9, name: 'Motherboard Z790 ATX', price: 850000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Motherboard' },
-        { id: 10, name: 'Motherboard B660M Micro-ATX', price: 450000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Motherboard' }
+        { id: 9, name: 'Motherboard Z790 ATX', price: 850000, image: 'img/motherboard.png' },
+        { id: 10, name: 'Motherboard B660M Micro-ATX', price: 450000, image: 'img/motherboard.png' },
+        { id: 18, name: 'Motherboard X570 Gaming', price: 780000, image: 'img/motherboard.png' }
     ],
     storage: [
-        { id: 11, name: 'SSD NVMe 1TB', price: 380000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=SSD' },
-        { id: 12, name: 'HDD 2TB', price: 250000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=HDD' }
+        { id: 11, name: 'SSD NVMe 1TB', price: 380000, image: 'img/Discoduro.png' },
+        { id: 12, name: 'HDD 2TB', price: 250000, image: 'img/Discoduro.png' },
+        { id: 19, name: 'SSD SATA 500GB', price: 220000, image: 'img/Discoduro.png' },
+        { id: 20, name: 'HDD 4TB Gaming', price: 420000, image: 'img/Discoduro.png' }
     ],
     ram: [
-        { id: 13, name: 'RAM DDR5 32GB (2x16GB) 6000MHz', price: 650000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=RAM' },
-        { id: 14, name: 'RAM DDR4 16GB (2x8GB) 3200MHz', price: 280000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=RAM' }
+        { id: 13, name: 'RAM DDR5 32GB (2x16GB) 6000MHz', price: 650000, image: 'img/tarjetasram.png' },
+        { id: 14, name: 'RAM DDR4 16GB (2x8GB) 3200MHz', price: 280000, image: 'img/tarjetasram.png' },
+        { id: 21, name: 'RAM DDR5 64GB (2x32GB) RGB', price: 1280000, image: 'img/tarjetasram.png' },
+        { id: 22, name: 'RAM DDR4 32GB (2x16GB) 3600MHz', price: 480000, image: 'img/tarjetasram.png' }
     ],
     cpu: [
-        { id: 15, name: 'Intel Core i7-13700K', price: 1850000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=Intel' },
-        { id: 16, name: 'AMD Ryzen 7 7700X', price: 1650000, image: 'https://via.placeholder.com/150x150/1a1a1a/ffffff?text=AMD' }
+        { id: 15, name: 'Intel Core i7-13700K', price: 1850000, image: 'img/procesador.png' },
+        { id: 16, name: 'AMD Ryzen 7 7700X', price: 1650000, image: 'img/procesador.png' },
+        { id: 23, name: 'Intel Core i9-13900K', price: 2450000, image: 'img/procesador.png' },
+        { id: 24, name: 'AMD Ryzen 9 7950X', price: 2850000, image: 'img/procesador.png' },
+        { id: 25, name: 'Intel Core i5-13600K', price: 1250000, image: 'img/procesador.png' }
     ]
 };
 
@@ -99,6 +108,12 @@ function closeSelector() {
 function selectComponent(componentType, product) {
     pcBuild[componentType] = product;
 
+    // Update progress indicator
+    const progressItem = document.querySelector(`.progress-item[data-component="${componentType}"]`);
+    if (progressItem) {
+        progressItem.classList.add('completed');
+    }
+
     // Update component card
     const card = document.getElementById(`${componentType}-card`);
     const image = document.getElementById(`${componentType}-image`);
@@ -121,17 +136,20 @@ function selectComponent(componentType, product) {
 function updateSummary() {
     const summaryItems = document.getElementById('summary-items');
     const totalPrice = document.getElementById('total-price');
+    const componentCounter = document.getElementById('component-counter');
 
     // Clear current summary
     summaryItems.innerHTML = '';
 
     let total = 0;
+    let componentCount = 0;
     let hasComponents = false;
 
     // Add each selected component to summary
     for (const [type, component] of Object.entries(pcBuild)) {
         if (component) {
             hasComponents = true;
+            componentCount++;
             total += component.price;
 
             const summaryItem = document.createElement('div');
@@ -145,8 +163,11 @@ function updateSummary() {
     }
 
     if (!hasComponents) {
-        summaryItems.innerHTML = '<p class="empty-message">No has seleccionado componentes aún</p>';
+        summaryItems.innerHTML = '<p class="empty-message">✨ Comienza seleccionando componentes</p>';
     }
+
+    // Update component counter
+    componentCounter.textContent = `${componentCount}/8`;
 
     totalPrice.textContent = `$${total.toLocaleString('es-CO')}`;
 }
